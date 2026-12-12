@@ -255,7 +255,7 @@ void SWSCreateExtensionsMenu(HMENU hExtensionsMenu)
 			AddToMenu(hMenu, SWS_SEPARATOR, 0);
 	}
 
-	AddToMenu(hMenu, __LOCALIZE("Auto Color/Icon/Layout", "sws_ext_menu"), NamedCommandLookup("_SWSAUTOCOLOR_OPEN"));
+	AddToMenu(hMenu, __LOCALIZE("Auto color/Icon/Layout", "sws_ext_menu"), NamedCommandLookup("_SWSAUTOCOLOR_OPEN"));
 
 	HMENU hAutoRenderSubMenu = CreatePopupMenu();
 	AddSubMenu(hMenu, hAutoRenderSubMenu, __LOCALIZE("Autorender", "sws_ext_menu"));
@@ -268,8 +268,8 @@ void SWSCreateExtensionsMenu(HMENU hExtensionsMenu)
 
 	AddToMenu(hMenu, __LOCALIZE("Command parameters...", "sws_ext_menu"), NamedCommandLookup("_XENAKIOS_SHOW_COMMANDPARAMS"));
 	AddToMenu(hMenu, __LOCALIZE("Contextual toolbars...", "sws_ext_menu"), NamedCommandLookup("_BR_CONTEXTUAL_TOOLBARS_PREF"));
-	AddToMenu(hMenu, __LOCALIZE("Cue Buss generator", "sws_ext_menu"), NamedCommandLookup("_S&M_SENDS4"));
-	AddToMenu(hMenu, __LOCALIZE("Cycle Action editor...", "sws_ext_menu"), NamedCommandLookup("_S&M_CYCLEDITOR"));
+	AddToMenu(hMenu, __LOCALIZE("Cue buss generator", "sws_ext_menu"), NamedCommandLookup("_S&M_SENDS4"));
+	AddToMenu(hMenu, __LOCALIZE("Cycle action editor...", "sws_ext_menu"), NamedCommandLookup("_S&M_CYCLEDITOR"));
 	AddToMenu(hMenu, __LOCALIZE("Envelope processor...", "sws_ext_menu"), NamedCommandLookup("_PADRE_ENVPROC"));
 //	AddToMenu(hMenu, __LOCALIZE("Fill gaps...", "sws_ext_menu"), NamedCommandLookup("_SWS_AWFILLGAPSADV"));
 	AddToMenu(hMenu, __LOCALIZE("Find", "sws_ext_menu"), NamedCommandLookup("_S&M_SHOWFIND"));
@@ -277,11 +277,11 @@ void SWSCreateExtensionsMenu(HMENU hExtensionsMenu)
 	AddToMenu(hMenu, __LOCALIZE("Label processor...", "sws_ext_menu"), NamedCommandLookup("_IX_LABEL_PROC"));
 	AddToMenu(hMenu, __LOCALIZE("Loudness...", "sws_ext_menu"), NamedCommandLookup("_BR_ANALAYZE_LOUDNESS_DLG"));
 	AddToMenu(hMenu, __LOCALIZE("LFO generator...", "sws_ext_menu"), NamedCommandLookup("_PADRE_ENVLFO"));
-	AddToMenu(hMenu, __LOCALIZE("Live Configs", "sws_ext_menu"), NamedCommandLookup("_S&M_SHOWMIDILIVE"));
+	AddToMenu(hMenu, __LOCALIZE("Live configs", "sws_ext_menu"), NamedCommandLookup("_S&M_SHOWMIDILIVE"));
 
 	HMENU hMarkerSubMenu = CreatePopupMenu();
 	AddSubMenu(hMenu, hMarkerSubMenu, __LOCALIZE("Marker utilities", "sws_ext_menu"));
-	AddToMenu(hMarkerSubMenu, __LOCALIZE("MarkerList", "sws_ext_menu"), NamedCommandLookup("_SWSMARKERLIST1"));
+	AddToMenu(hMarkerSubMenu, __LOCALIZE("Marker list", "sws_ext_menu"), NamedCommandLookup("_SWSMARKERLIST1"));
 	AddToMenu(hMarkerSubMenu, SWS_SEPARATOR, 0);
 	AddToMenu(hMarkerSubMenu, __LOCALIZE("Load marker set...", "sws_ext_menu"), NamedCommandLookup("_SWSMARKERLIST2"));
 	AddToMenu(hMarkerSubMenu, __LOCALIZE("Save marker set...", "sws_ext_menu"), NamedCommandLookup("_SWSMARKERLIST3"));
@@ -300,8 +300,8 @@ void SWSCreateExtensionsMenu(HMENU hExtensionsMenu)
 	AddToMenu(hMenu, __LOCALIZE("Notes", "sws_ext_menu"), NamedCommandLookup("_S&M_SHOW_NOTES_VIEW"));
 
 	HMENU hPrjMgmtSubMenu = CreatePopupMenu();
-	AddSubMenu(hMenu, hPrjMgmtSubMenu, __LOCALIZE("Project Management", "sws_ext_menu"));
-	AddToMenu(hPrjMgmtSubMenu, __LOCALIZE("ProjectList", "sws_ext_menu"), NamedCommandLookup("_SWS_PROJLIST_OPEN"));
+	AddSubMenu(hMenu, hPrjMgmtSubMenu, __LOCALIZE("Project management", "sws_ext_menu"));
+	AddToMenu(hPrjMgmtSubMenu, __LOCALIZE("Project list", "sws_ext_menu"), NamedCommandLookup("_SWS_PROJLIST_OPEN"));
 	AddToMenu(hPrjMgmtSubMenu, SWS_SEPARATOR, 0);
 	AddToMenu(hPrjMgmtSubMenu, __LOCALIZE("Open projects from list...", "sws_ext_menu"), NamedCommandLookup("_SWS_PROJLISTSOPEN"));
 	AddToMenu(hPrjMgmtSubMenu, __LOCALIZE("Save list of open projects...", "sws_ext_menu"), NamedCommandLookup("_SWS_PROJLISTSAVE"));
@@ -321,7 +321,7 @@ void SWSCreateExtensionsMenu(HMENU hExtensionsMenu)
 	AddToMenu(hStartupSubMenu, __LOCALIZE("Show project/global startup actions...", "sws_ext_menu"), NamedCommandLookup("_S&M_SHOW_PRJ_ACTION"));
 
 	AddToMenu(hMenu, __LOCALIZE("ReaConsole...", "sws_ext_menu"), NamedCommandLookup("_SWSCONSOLE"));
-	AddToMenu(hMenu, __LOCALIZE("Region Playlist", "sws_ext_menu"), NamedCommandLookup("_S&M_SHOW_RGN_PLAYLIST"));
+	AddToMenu(hMenu, __LOCALIZE("Region playlist", "sws_ext_menu"), NamedCommandLookup("_S&M_SHOW_RGN_PLAYLIST"));
 	AddToMenu(hMenu, __LOCALIZE("Resources", "sws_ext_menu"), NamedCommandLookup("_S&M_SHOW_RESOURCES_VIEW"));
 	AddToMenu(hMenu, __LOCALIZE("Snapshots", "sws_ext_menu"), NamedCommandLookup("_SWSSNAPSHOT_OPEN"));
 

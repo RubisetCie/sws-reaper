@@ -1,23 +1,15 @@
-# SWS Extension
-
-[![Build status](https://ci.appveyor.com/api/projects/status/6jq0uwut3mx14xp4/branch/master?svg=true)](https://ci.appveyor.com/project/reaper-oss/sws/branch/master)
+# Standing Water Studios Extension
 
 The SWS extension is a collection of features that seamlessly integrate into
 REAPER, the Digital Audio Workstation (DAW) software by Cockos, Inc.
 
-For more information on the capabilities of the SWS extension or to download it,
+For more information on the capabilities of the SWS extension,
 please visit the [end-user website](https://www.sws-extension.org).
 For more information on REAPER itself or to download the latest version,
 go to [reaper.fm](https://www.reaper.fm).
 
-You are welcome to contribute! Just fork the repo and send us a pull request
-(also see [Submitting pull requests](https://github.com/reaper-oss/sws/wiki/Submitting-pull-requests)
-in the [wiki](https://github.com/reaper-oss/sws/wiki)).
-See [Building the SWS Extension](https://github.com/reaper-oss/sws/wiki/Building-the-SWS-Extension)
-for build instructions.
-
-While not strictly required by the license, if you use the code in your own
-project we would like definitely like to hear from you.
+This is a personal fork that changes nothing to the original, apart from changing some names, menus, etc for better consistency.
+If you are not me, you'd probably be better off using [the original SWS](https://github.com/reaper-oss/sws).
 
 The SWS extension includes the following 3rd party libraries (which are all
 similarly licensed):
