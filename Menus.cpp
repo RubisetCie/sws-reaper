@@ -255,7 +255,7 @@ void SWSCreateExtensionsMenu(HMENU hExtensionsMenu)
 			AddToMenu(hMenu, SWS_SEPARATOR, 0);
 	}
 
-	AddToMenu(hMenu, __LOCALIZE("Auto color/Icon/Layout", "sws_ext_menu"), NamedCommandLookup("_SWSAUTOCOLOR_OPEN"));
+	AddToMenu(hMenu, __LOCALIZE("Auto color/icon/layout", "sws_ext_menu"), NamedCommandLookup("_SWSAUTOCOLOR_OPEN"));
 
 	HMENU hAutoRenderSubMenu = CreatePopupMenu();
 	AddSubMenu(hMenu, hAutoRenderSubMenu, __LOCALIZE("Autorender", "sws_ext_menu"));

@@ -37,7 +37,6 @@
 #include "BR_Misc.h"
 #include "BR_ProjState.h"
 #include "BR_Tempo.h"
-#include "BR_Update.h"
 #include "BR_Util.h"
 #include "../SnM/SnM.h"
 #include "../SnM/SnM_Util.h"
@@ -1295,7 +1294,6 @@ void BR_Exit ()
 	LoudnessInitExit(false);
 	ProjectTrackSelInitExit(false);
 	ProjStateInitExit(false);
-	VersionCheckInitExit(false);
 
 	ME_StopMidiTakePreview(NULL, 0, 0, 0, NULL); // in case any kind of preview is happening right now, make sure it's stopped
 }

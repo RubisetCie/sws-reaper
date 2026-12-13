@@ -15,6 +15,5 @@ PRIVATE
   BR_Tempo.cpp
   BR_TempoDlg.cpp
   BR_Timer.cpp
-  BR_Update.cpp
   BR_Util.cpp
 )
